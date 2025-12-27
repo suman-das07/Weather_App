@@ -2,7 +2,6 @@ class AqiResponse {
   final List<AqiData> list;
 
   AqiResponse({required this.list});
-
   factory AqiResponse.fromJson(Map<String, dynamic>? json) {
     return AqiResponse(
       list: (json?['list'] as List?)
